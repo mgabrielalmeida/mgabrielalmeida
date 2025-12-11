@@ -1,16 +1,54 @@
-## Hi there 👋
+<h1 align="left">💡 Sobre mim</h1>
 
-<!--
-**mgabrielalmeida/mgabrielalmeida** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+Meu nome é **Gabriel Matias de Almeida**, sou estudante de Ciência da Computação na Universidade Federal do Ceará, atualmente no quarto período. Tenho forte interesse em desenvolvimento de software, análise e construção de algoritmos e nos fundamentos matemáticos da Computação.
 
-Here are some ideas to get you started:
+Minha formação na UFC envolve uma base teórica robusta (lógica matemática, estruturas de dados, análise de algoritmos, teoria da computação) que me permite aprender novas tecnologias com rapidez e profundidade.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, trabalho como bolsista remunerado no PET Computação UFC, participando de projetos focados principalmente no ensino e estudo de programação competitiva e robótica, bem como sou um dos principais organizadores da **Olimpíada Cearense de Informática**.
+</p>
+
+<p align="left">
+📚 Inglês avançado • Francês intermediário  
+</p>
+
+---
+
+### 🛠️ Stack
+
+<div align="left">
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="32"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32"/>
+
+</div>
+
+---
+
+### 📌 Projetos em destaque
+
+- 🎮 **Forgotten Sigils** - RPG 2D baseado em magias, desenvolvido na Unity  
+- 🧵 **Gestor de Vestuário Pessoal (GVP)** - Sistema desktop em Java  
+- 🧊 **RayTracing Engine** - Projeto de Computação Gráfica em C++  
+
+---
+
+### 📫 Contatos
+
+<div align="left">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/mgabrielalmeida)  
+[![Email](https://img.shields.io/badge/Email-333?style=flat&logo=gmail&logoColor=white)](mailto:gabriel.matias.lg@gmail.com)
+
+</div>
+
