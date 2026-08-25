@@ -1,7 +1,7 @@
 <h1 align="left">💡 Sobre mim</h1>
 
 <p align="left">
-Meu nome é **Gabriel Matias de Almeida**, sou estudante de Ciência da Computação na Universidade Federal do Ceará, atualmente no quarto período. Tenho forte interesse em desenvolvimento de software, análise e construção de algoritmos e nos fundamentos matemáticos da Computação.
+Meu nome é **Gabriel Matias de Almeida**, sou estudante de Ciência da Computação na Universidade Federal do Ceará, atualmente no sexto período. Tenho forte interesse em desenvolvimento de software, construção e análise de algoritmos e nos fundamentos matemáticos da Computação.
 
 Minha formação na UFC envolve uma base teórica robusta (lógica matemática, estruturas de dados, análise de algoritmos, teoria da computação) que me permite aprender novas tecnologias com rapidez e profundidade.
 
@@ -35,11 +35,12 @@ Atualmente, trabalho como bolsista remunerado no PET Computação UFC, participa
 
 ---
 
-### 📌 Projetos em destaque
+### 📌 Alguns projetos
 
 - 🎮 **Forgotten Sigils** - RPG 2D baseado em magias, desenvolvido na Unity  
-- 🧵 **Gestor de Vestuário Pessoal (GVP)** - Sistema desktop em Java  
-- 🧊 **RayTracing Engine** - Projeto de Computação Gráfica em C++  
+- 🧵 **Gestor de Vestuário Pessoal (GVP)** - Sistema desktop básico em Java  
+- 🧊 **RayTracing Engine** - Projeto de Computação Gráfica em C++
+- 🗣️ **Sententia** - Aplicativo mobile de aprendizagem de idiomas
 
 ---
 
